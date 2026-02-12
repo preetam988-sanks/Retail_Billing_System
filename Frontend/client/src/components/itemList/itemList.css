@@ -1,0 +1,16 @@
+.itemImage {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: #222;
+    margin-right: 15px;
+}
+
+.itemImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}

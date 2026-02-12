@@ -1,0 +1,35 @@
+import axios from "axios";
+
+export const addItem = async (item) => {
+    return await axios.post(
+        "http://localhost:9090/api/v1.0/admin/items",
+        item,
+        {
+            headers: {
+                Authorization: `Bearer ${localStorage.getItem("token")}`
+            }
+        }
+    );
+};
+
+export const deleteItem = async (itemId) => {
+    return await axios.delete(
+        `http://localhost:9090/api/v1.0/admin/items/${itemId}`,
+        {
+            headers: {
+                Authorization: `Bearer ${localStorage.getItem("token")}`
+            }
+        }
+    );
+};
+
+export const fetchItem = async () => {
+    return await axios.get(
+        `http://localhost:9090/api/v1.0/items`,
+        {
+            headers: {
+                Authorization: `Bearer ${localStorage.getItem("token")}`
+            }
+        }
+    );
+};

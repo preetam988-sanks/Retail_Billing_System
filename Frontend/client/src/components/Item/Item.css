@@ -1,0 +1,13 @@
+.item-card:hover{
+    transform:translateY(-5px);
+    transition: transform 0.3s ease-in-out;
+    box-shadow: lightcoral;
+    cursor: pointer;
+}
+.item-image{
+    width:70px;
+    height:80px;
+    border-radius: 10px;
+    border: 3px solid white;
+
+}

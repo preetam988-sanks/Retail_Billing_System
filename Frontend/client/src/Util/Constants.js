@@ -1,0 +1,4 @@
+export const AppConstants={
+        RAZORPAY_KEY_ID:"rzp_test_09283q40932894322943294329493294329429329324328432"
+
+}

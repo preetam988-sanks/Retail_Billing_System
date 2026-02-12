@@ -1,0 +1,12 @@
+.color-picker-wrapper {
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: auto;
+    position: relative;
+}
+.form-container {
+    overflow: visible !important;
+}
+.react-color {
+    box-shadow: none !important;
+}
